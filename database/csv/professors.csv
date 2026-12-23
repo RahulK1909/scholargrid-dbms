@@ -1,0 +1,33 @@
+prof_id,full_name,dept_id,designation,salary,hire_year,email,research_area
+201,Dr. Suresh Deshmukh,1,Professor & Chair,171000,2008,suresh.deshmukh@scholargrid.edu.in,Database Internals
+202,Dr. Anand Kulkarni,1,Professor,148000,2011,anand.kulkarni@scholargrid.edu.in,Query Engines
+203,Dr. Meera Joshi,1,Associate Professor,120000,2018,meera.joshi@scholargrid.edu.in,Cloud Systems
+204,Prof. Pradeep Patil,1,Assistant Professor,96000,2022,pradeep.patil@scholargrid.edu.in,Applied Cryptography
+205,Dr. Shobha Bhat,2,Professor & Chair,167000,2008,shobha.bhat@scholargrid.edu.in,Low-Power VLSI
+206,Dr. Naveen Rao,2,Professor,146000,2013,naveen.rao@scholargrid.edu.in,Wireless MIMO
+207,Dr. Kalpana Hegde,2,Associate Professor,125000,2015,kalpana.hegde@scholargrid.edu.in,Edge IoT Hardware
+208,Prof. Ramesh Shetty,2,Assistant Professor,97000,2022,ramesh.shetty@scholargrid.edu.in,Optical Networks
+209,Dr. Deepak Naik,3,Professor & Chair,167000,2008,deepak.naik@scholargrid.edu.in,Foundation Models
+210,Dr. Savitha Kamat,3,Professor,150000,2011,savitha.kamat@scholargrid.edu.in,Knowledge Graphs
+211,Dr. Kishore Reddy,3,Associate Professor,125000,2016,kishore.reddy@scholargrid.edu.in,Statistical Learning
+212,Prof. Anjali Iyer,3,Assistant Professor,95000,2021,anjali.iyer@scholargrid.edu.in,Multimodal Vision
+213,Dr. Subhash Menon,4,Professor & Chair,165000,2005,subhash.menon@scholargrid.edu.in,Aero-Thermodynamics
+214,Dr. Madhavi Nair,4,Professor,142000,2010,madhavi.nair@scholargrid.edu.in,3D Metal Printing
+215,Dr. Umesh Gowda,4,Associate Professor,126000,2017,umesh.gowda@scholargrid.edu.in,Smart Materials
+216,Prof. Nirmala Desai,4,Assistant Professor,94000,2021,nirmala.desai@scholargrid.edu.in,Robotics Mechanics
+217,Dr. Dinesh Sharma,5,Professor & Chair,169000,2007,dinesh.sharma@scholargrid.edu.in,Seismic Design
+218,Dr. Rohini Verma,5,Professor,147000,2013,rohini.verma@scholargrid.edu.in,Urban Mobility
+219,Dr. Satish Pawar,5,Associate Professor,120000,2018,satish.pawar@scholargrid.edu.in,Green Concrete
+220,Prof. Geetha Jadhav,5,Assistant Professor,98000,2022,geetha.jadhav@scholargrid.edu.in,Water Systems
+221,Dr. Mohan Chavan,6,Professor & Chair,172000,2008,mohan.chavan@scholargrid.edu.in,Swarm Robotics
+222,Dr. Bharathi Shinde,6,Professor,145000,2012,bharathi.shinde@scholargrid.edu.in,Bio-Inspired Actuators
+223,Dr. Yogesh Hiremath,6,Associate Professor,125000,2017,yogesh.hiremath@scholargrid.edu.in,Visual SLAM
+224,Prof. Shilpa Biradar,6,Assistant Professor,94000,2022,shilpa.biradar@scholargrid.edu.in,Nonlinear Control
+225,Dr. Rajendra Savadatti,7,Professor & Chair,173000,2006,rajendra.savadatti@scholargrid.edu.in,CRISPR Engineering
+226,Dr. Seema Angadi,7,Professor,149000,2011,seema.angadi@scholargrid.edu.in,Computational Genomics
+227,Dr. Vivek Bellad,7,Associate Professor,123000,2015,vivek.bellad@scholargrid.edu.in,Fermentation Tech
+228,Prof. Archana Goudar,7,Assistant Professor,98000,2022,archana.goudar@scholargrid.edu.in,Biomaterials
+229,Dr. Sanjay Mathad,8,Professor & Chair,171000,2008,sanjay.mathad@scholargrid.edu.in,Net-Zero Buildings
+230,Dr. Hema Katti,8,Professor,145000,2011,hema.katti@scholargrid.edu.in,Transit Urbanism
+231,Dr. Nitin Kamble,8,Associate Professor,118000,2018,nitin.kamble@scholargrid.edu.in,Generative Facades
+232,Prof. Latha Shenoy,8,Assistant Professor,92000,2023,latha.shenoy@scholargrid.edu.in,Adaptive Reuse

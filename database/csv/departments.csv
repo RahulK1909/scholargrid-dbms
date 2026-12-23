@@ -1,0 +1,9 @@
+dept_id,dept_code,dept_name,building,annual_budget,established_year
+1,CSE,Computer Science & Engineering,Turing Computing Block,4800000,1986
+2,ECE,Electronics & Communication,Maxwell Circuit Wing,3950000,1984
+3,AIDS,AI & Data Science,Shannon Analytics Pavilion,4550000,2021
+4,MECH,Mechanical Engineering,Watt Dynamics Hall,3550000,1968
+5,CIVIL,Civil & Environmental Engg,Visvesvaraya Block,3150000,1962
+6,ROBO,Robotics & Autonomous Systems,Mechatronics Foundry,4100000,2020
+7,BIOT,Biotechnology & Genomics,Mendel BioSciences Wing,3250000,2005
+8,ARCH,Architecture & Urban Design,Corbusier Design Studio,2900000,1996

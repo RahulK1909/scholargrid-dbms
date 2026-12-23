@@ -1,0 +1,21 @@
+room_id,building,room_number,capacity,room_type
+LH-101,Turing Computing Block,101,75,Interactive Lecture Hall
+LH-102,Turing Computing Block,102,75,Interactive Lecture Hall
+DB-LAB1,Turing Computing Block,204,42,Relational & NoSQL Lab
+SYS-LAB,Turing Computing Block,206,42,OS & Kernel Lab
+LH-201,Maxwell Circuit Wing,201,68,Smart Classroom
+VLSI-01,Maxwell Circuit Wing,212,36,Chip Design Lab
+AI-POD1,Shannon Analytics Pavilion,301,84,Data Science Arena
+GPU-LAB,Shannon Analytics Pavilion,308,38,HPC & Neural Lab
+LH-401,Watt Dynamics Hall,104,60,CAD & Modeling Hall
+THM-LAB,Watt Dynamics Hall,115,32,Thermal Fluids Lab
+LH-501,Visvesvaraya Block,106,65,Structural Hall
+GEO-LAB,Visvesvaraya Block,114,30,Soil & Geo Lab
+LH-601,Mechatronics Foundry,201,56,Control Systems Room
+ROS-LAB,Mechatronics Foundry,209,34,Autonomous Robotics Lab
+LH-701,Mendel BioSciences Wing,103,52,Bio Seminar Room
+GEN-LAB,Mendel BioSciences Wing,111,28,Sequencing Lab
+ST-801,Corbusier Design Studio,101,48,Architecture Studio I
+ST-802,Corbusier Design Studio,203,48,Spatial Planning Studio
+AUD-01,Central Convention Hall,100,320,Main Auditorium
+SEM-02,Knowledge Resource Center,304,110,Research Seminar Hall

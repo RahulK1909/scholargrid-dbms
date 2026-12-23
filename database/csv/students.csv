@@ -1,0 +1,169 @@
+student_id,usn,full_name,gender,dept_id,semester,admission_year,cgpa,email,city,residence_type,scholarship_tier
+2001,02SG26CS001,Amogh Menon,M,1,2,2026,7.72,02sg26cs001@scholargrid.edu.in,Davangere,Hosteller,Regular
+2002,02SG24CS002,Anvi Pillai,F,1,6,2024,6.81,02sg24cs002@scholargrid.edu.in,Shivamogga,Hosteller,Regular
+2003,02SG26CS003,Harshit Pillai,M,1,2,2026,7.59,02sg26cs003@scholargrid.edu.in,Vijayapura,Day Scholar,Regular
+2004,02SG25CS004,Sangeetha Kulkarni,F,1,4,2025,8.59,02sg25cs004@scholargrid.edu.in,Coimbatore,Hosteller,Honor Grant
+2005,02SG23CS005,Chinmay Goudar,M,1,7,2023,8.07,02sg23cs005@scholargrid.edu.in,Udupi,Hosteller,Regular
+2006,02SG26CS006,Rutuja Jadhav,F,1,2,2026,8.59,02sg26cs006@scholargrid.edu.in,Hubballi,Day Scholar,Honor Grant
+2007,02SG23CS007,Lakshya Deshmukh,M,1,7,2023,9.3,02sg23cs007@scholargrid.edu.in,Shivamogga,Day Scholar,Dean's Fellow
+2008,02SG26CS008,Khushi Chavan,F,1,2,2026,8.66,02sg26cs008@scholargrid.edu.in,Pune,Day Scholar,Honor Grant
+2009,02SG24CS009,Ishaan Hiremath,M,1,5,2024,8.19,02sg24cs009@scholargrid.edu.in,Shivamogga,Hosteller,Regular
+2010,02SG26CS010,Arundhati Iyer,F,1,2,2026,9.56,02sg26cs010@scholargrid.edu.in,Dharwad,Hosteller,Dean's Fellow
+2011,02SG24CS011,Sanket Bhat,M,1,6,2024,7.85,02sg24cs011@scholargrid.edu.in,Kalaburagi,Day Scholar,Regular
+2012,02SG25CS012,Prisha Sharma,F,1,4,2025,8.4,02sg25cs012@scholargrid.edu.in,Mangaluru,Hosteller,Regular
+2013,02SG26CS013,Chinmay Patil,M,1,2,2026,8.0,02sg26cs013@scholargrid.edu.in,Udupi,Day Scholar,Regular
+2014,02SG24CS014,Pavithra Patil,F,1,6,2024,7.92,02sg24cs014@scholargrid.edu.in,Mysuru,Day Scholar,Regular
+2015,02SG26CS015,Kunal Goudar,M,1,2,2026,8.89,02sg26cs015@scholargrid.edu.in,Mangaluru,Day Scholar,Honor Grant
+2016,02SG24CS016,Pavithra Sharma,F,1,6,2024,8.42,02sg24cs016@scholargrid.edu.in,Pune,Hosteller,Regular
+2017,02SG25CS017,Atharv Bhat,M,1,4,2025,7.41,02sg25cs017@scholargrid.edu.in,Ballari,Hosteller,Regular
+2018,02SG23CS018,Mahi Shinde,F,1,7,2023,9.93,02sg23cs018@scholargrid.edu.in,Davangere,Day Scholar,Dean's Fellow
+2019,02SG24CS019,Vinay Goudar,M,1,6,2024,6.62,02sg24cs019@scholargrid.edu.in,Udupi,Day Scholar,Regular
+2020,02SG26CS020,Aaradhya Bhat,F,1,2,2026,8.0,02sg26cs020@scholargrid.edu.in,Coimbatore,Day Scholar,Regular
+2021,02SG23CS021,Gagan Reddy,M,1,8,2023,9.68,02sg23cs021@scholargrid.edu.in,Belagavi,Hosteller,Dean's Fellow
+2022,02SG23EC001,Naman Mittal,M,2,7,2023,8.69,02sg23ec001@scholargrid.edu.in,Belagavi,Day Scholar,Honor Grant
+2023,02SG25EC002,Varsha Hiremath,F,2,3,2025,9.8,02sg25ec002@scholargrid.edu.in,Chennai,Day Scholar,Dean's Fellow
+2024,02SG23EC003,Sanket Katti,M,2,7,2023,9.74,02sg23ec003@scholargrid.edu.in,Coimbatore,Day Scholar,Dean's Fellow
+2025,02SG23EC004,Vidya Mittal,F,2,7,2023,7.95,02sg23ec004@scholargrid.edu.in,Coimbatore,Day Scholar,Regular
+2026,02SG25EC005,Tarun Vyas,M,2,4,2025,9.28,02sg25ec005@scholargrid.edu.in,Dharwad,Hosteller,Dean's Fellow
+2027,02SG23EC006,Gauri Shinde,F,2,8,2023,8.01,02sg23ec006@scholargrid.edu.in,Kalaburagi,Day Scholar,Regular
+2028,02SG24EC007,Tarun Shenoy,M,2,5,2024,6.06,02sg24ec007@scholargrid.edu.in,Davangere,Hosteller,Regular
+2029,02SG23EC008,Mahi Mathad,F,2,7,2023,9.7,02sg23ec008@scholargrid.edu.in,Vijayapura,Day Scholar,Dean's Fellow
+2030,02SG25EC009,Shubham Naik,M,2,3,2025,9.63,02sg25ec009@scholargrid.edu.in,Belagavi,Hosteller,Dean's Fellow
+2031,02SG26EC010,Hamsa Deshmukh,F,2,2,2026,8.18,02sg26ec010@scholargrid.edu.in,Pune,Day Scholar,Regular
+2032,02SG24EC011,Karan Bansal,M,2,5,2024,7.36,02sg24ec011@scholargrid.edu.in,Udupi,Hosteller,Regular
+2033,02SG23EC012,Jhanvi Deshmukh,F,2,7,2023,8.42,02sg23ec012@scholargrid.edu.in,Coimbatore,Day Scholar,Regular
+2034,02SG26EC013,Naman Vyas,M,2,2,2026,8.12,02sg26ec013@scholargrid.edu.in,Bengaluru,Hosteller,Regular
+2035,02SG26EC014,Tejaswini Malhotra,F,2,2,2026,7.14,02sg26ec014@scholargrid.edu.in,Davangere,Day Scholar,Regular
+2036,02SG23EC015,Karan Jadhav,M,2,7,2023,9.28,02sg23ec015@scholargrid.edu.in,Ballari,Day Scholar,Dean's Fellow
+2037,02SG24EC016,Charitha Katti,F,2,6,2024,9.21,02sg24ec016@scholargrid.edu.in,Coimbatore,Hosteller,Dean's Fellow
+2038,02SG23EC017,Raghav Kamat,M,2,7,2023,7.81,02sg23ec017@scholargrid.edu.in,Ballari,Hosteller,Regular
+2039,02SG26EC018,Avni Savadatti,F,2,2,2026,8.88,02sg26ec018@scholargrid.edu.in,Bengaluru,Hosteller,Honor Grant
+2040,02SG25EC019,Kunal Mathad,M,2,4,2025,7.69,02sg25ec019@scholargrid.edu.in,Hubballi,Day Scholar,Regular
+2041,02SG23EC020,Charitha Shinde,F,2,8,2023,8.41,02sg23ec020@scholargrid.edu.in,Belagavi,Day Scholar,Regular
+2042,02SG26EC021,Praveen Bellad,M,2,2,2026,7.71,02sg26ec021@scholargrid.edu.in,Coimbatore,Day Scholar,Regular
+2043,02SG25AD001,Saurabh Shinde,M,3,4,2025,8.0,02sg25ad001@scholargrid.edu.in,Dharwad,Day Scholar,Regular
+2044,02SG24AD002,Payal Mathad,F,3,6,2024,9.36,02sg24ad002@scholargrid.edu.in,Pune,Day Scholar,Dean's Fellow
+2045,02SG24AD003,Lakshya Malhotra,M,3,5,2024,8.41,02sg24ad003@scholargrid.edu.in,Mangaluru,Day Scholar,Regular
+2046,02SG25AD004,Komal Joshi,F,3,3,2025,8.72,02sg25ad004@scholargrid.edu.in,Ballari,Hosteller,Honor Grant
+2047,02SG25AD005,Abhinav Verma,M,3,4,2025,8.07,02sg25ad005@scholargrid.edu.in,Coimbatore,Hosteller,Regular
+2048,02SG25AD006,Anvi Iyer,F,3,4,2025,6.45,02sg25ad006@scholargrid.edu.in,Dharwad,Day Scholar,Regular
+2049,02SG25AD007,Praveen Shetty,M,3,3,2025,9.58,02sg25ad007@scholargrid.edu.in,Vijayapura,Day Scholar,Dean's Fellow
+2050,02SG26AD008,Anushka Angadi,F,3,2,2026,8.87,02sg26ad008@scholargrid.edu.in,Coimbatore,Hosteller,Honor Grant
+2051,02SG23AD009,Kabir Mathad,M,3,7,2023,9.55,02sg23ad009@scholargrid.edu.in,Hubballi,Day Scholar,Dean's Fellow
+2052,02SG23AD010,Yamini Hegde,F,3,7,2023,8.29,02sg23ad010@scholargrid.edu.in,Dharwad,Hosteller,Regular
+2053,02SG25AD011,Uday Jadhav,M,3,4,2025,7.41,02sg25ad011@scholargrid.edu.in,Hubballi,Day Scholar,Regular
+2054,02SG24AD012,Khushi Verma,F,3,6,2024,8.44,02sg24ad012@scholargrid.edu.in,Shivamogga,Hosteller,Regular
+2055,02SG26AD013,Raghav Kini,M,3,2,2026,8.29,02sg26ad013@scholargrid.edu.in,Ballari,Hosteller,Regular
+2056,02SG25AD014,Yamini Chavan,F,3,4,2025,8.54,02sg25ad014@scholargrid.edu.in,Hyderabad,Hosteller,Honor Grant
+2057,02SG25AD015,Ashwin Kamble,M,3,3,2025,9.2,02sg25ad015@scholargrid.edu.in,Dharwad,Hosteller,Dean's Fellow
+2058,02SG26AD016,Vanya Agarwal,F,3,2,2026,8.77,02sg26ad016@scholargrid.edu.in,Dharwad,Hosteller,Honor Grant
+2059,02SG23AD017,Atharv Kini,M,3,8,2023,8.21,02sg23ad017@scholargrid.edu.in,Ballari,Hosteller,Regular
+2060,02SG23AD018,Sakshi Rao,F,3,8,2023,7.52,02sg23ad018@scholargrid.edu.in,Hyderabad,Hosteller,Regular
+2061,02SG23AD019,Atharv Kulkarni,M,3,7,2023,9.01,02sg23ad019@scholargrid.edu.in,Mangaluru,Day Scholar,Honor Grant
+2062,02SG26AD020,Yamini Kini,F,3,2,2026,7.45,02sg26ad020@scholargrid.edu.in,Davangere,Hosteller,Regular
+2063,02SG23AD021,Lakshya Jadhav,M,3,7,2023,7.71,02sg23ad021@scholargrid.edu.in,Udupi,Hosteller,Regular
+2064,02SG24ME001,Neeraj Bhat,M,4,6,2024,8.05,02sg24me001@scholargrid.edu.in,Belagavi,Day Scholar,Regular
+2065,02SG23ME002,Vidya Shetty,F,4,7,2023,7.12,02sg23me002@scholargrid.edu.in,Udupi,Day Scholar,Regular
+2066,02SG25ME003,Naman Sharma,M,4,3,2025,6.79,02sg25me003@scholargrid.edu.in,Udupi,Day Scholar,Regular
+2067,02SG25ME004,Myra Hegde,F,4,4,2025,8.47,02sg25me004@scholargrid.edu.in,Mysuru,Hosteller,Regular
+2068,02SG24ME005,Uday Bellad,M,4,6,2024,8.17,02sg24me005@scholargrid.edu.in,Shivamogga,Hosteller,Regular
+2069,02SG26ME006,Khushi Nair,F,4,2,2026,8.59,02sg26me006@scholargrid.edu.in,Davangere,Hosteller,Honor Grant
+2070,02SG26ME007,Saurabh Kamble,M,4,2,2026,5.91,02sg26me007@scholargrid.edu.in,Shivamogga,Day Scholar,Regular
+2071,02SG23ME008,Ramya Pawar,F,4,8,2023,6.75,02sg23me008@scholargrid.edu.in,Bengaluru,Hosteller,Regular
+2072,02SG26ME009,Tushar Savadatti,M,4,2,2026,8.93,02sg26me009@scholargrid.edu.in,Kalaburagi,Hosteller,Honor Grant
+2073,02SG26ME010,Arundhati Desai,F,4,2,2026,9.25,02sg26me010@scholargrid.edu.in,Bengaluru,Day Scholar,Dean's Fellow
+2074,02SG25ME011,Saurabh Kamat,M,4,3,2025,7.54,02sg25me011@scholargrid.edu.in,Kalaburagi,Day Scholar,Regular
+2075,02SG24ME012,Anvi Savadatti,F,4,5,2024,7.16,02sg24me012@scholargrid.edu.in,Hubballi,Day Scholar,Regular
+2076,02SG24ME013,Sanket Agarwal,M,4,5,2024,8.01,02sg24me013@scholargrid.edu.in,Hubballi,Day Scholar,Regular
+2077,02SG23ME014,Avni Jadhav,F,4,8,2023,7.21,02sg23me014@scholargrid.edu.in,Bengaluru,Day Scholar,Regular
+2078,02SG23ME015,Jatin Kulkarni,M,4,8,2023,9.39,02sg23me015@scholargrid.edu.in,Pune,Day Scholar,Dean's Fellow
+2079,02SG24ME016,Swati Rao,F,4,6,2024,7.77,02sg24me016@scholargrid.edu.in,Hyderabad,Hosteller,Regular
+2080,02SG23ME017,Mayank Bansal,M,4,7,2023,7.76,02sg23me017@scholargrid.edu.in,Bengaluru,Hosteller,Regular
+2081,02SG25ME018,Aaradhya Shenoy,F,4,4,2025,7.49,02sg25me018@scholargrid.edu.in,Mangaluru,Hosteller,Regular
+2082,02SG26ME019,Raghav Rao,M,4,2,2026,7.72,02sg26me019@scholargrid.edu.in,Chennai,Hosteller,Regular
+2083,02SG23ME020,Anushka Kini,F,4,7,2023,8.75,02sg23me020@scholargrid.edu.in,Dharwad,Day Scholar,Honor Grant
+2084,02SG26ME021,Ishaan Sharma,M,4,2,2026,9.25,02sg26me021@scholargrid.edu.in,Pune,Hosteller,Dean's Fellow
+2085,02SG26CV001,Lakshya Patil,M,5,2,2026,7.32,02sg26cv001@scholargrid.edu.in,Hubballi,Day Scholar,Regular
+2086,02SG24CV002,Anushka Naik,F,5,5,2024,8.92,02sg24cv002@scholargrid.edu.in,Davangere,Hosteller,Honor Grant
+2087,02SG23CV003,Kabir Mittal,M,5,8,2023,8.04,02sg23cv003@scholargrid.edu.in,Coimbatore,Hosteller,Regular
+2088,02SG23CV004,Komal Angadi,F,5,8,2023,7.94,02sg23cv004@scholargrid.edu.in,Chennai,Hosteller,Regular
+2089,02SG24CV005,Mihir Jadhav,M,5,5,2024,9.94,02sg24cv005@scholargrid.edu.in,Hyderabad,Hosteller,Dean's Fellow
+2090,02SG25CV006,Rhea Savadatti,F,5,3,2025,8.58,02sg25cv006@scholargrid.edu.in,Mysuru,Day Scholar,Honor Grant
+2091,02SG23CV007,Harshit Desai,M,5,7,2023,6.31,02sg23cv007@scholargrid.edu.in,Vijayapura,Day Scholar,Regular
+2092,02SG23CV008,Sakshi Kamat,F,5,7,2023,9.13,02sg23cv008@scholargrid.edu.in,Mysuru,Day Scholar,Honor Grant
+2093,02SG25CV009,Atharv Pillai,M,5,4,2025,8.01,02sg25cv009@scholargrid.edu.in,Mysuru,Day Scholar,Regular
+2094,02SG26CV010,Charitha Kulkarni,F,5,2,2026,7.55,02sg26cv010@scholargrid.edu.in,Udupi,Day Scholar,Regular
+2095,02SG25CV011,Kabir Pawar,M,5,3,2025,7.69,02sg25cv011@scholargrid.edu.in,Pune,Day Scholar,Regular
+2096,02SG26CV012,Tejaswini Mittal,F,5,2,2026,7.69,02sg26cv012@scholargrid.edu.in,Udupi,Hosteller,Regular
+2097,02SG23CV013,Rakesh Iyer,M,5,7,2023,7.27,02sg23cv013@scholargrid.edu.in,Dharwad,Hosteller,Regular
+2098,02SG25CV014,Saanvi Savadatti,F,5,3,2025,9.31,02sg25cv014@scholargrid.edu.in,Chennai,Hosteller,Dean's Fellow
+2099,02SG23CV015,Ashwin Kamat,M,5,8,2023,9.46,02sg23cv015@scholargrid.edu.in,Udupi,Hosteller,Dean's Fellow
+2100,02SG23CV016,Soumya Shenoy,F,5,7,2023,7.98,02sg23cv016@scholargrid.edu.in,Mysuru,Hosteller,Regular
+2101,02SG24CV017,Naman Goudar,M,5,5,2024,9.72,02sg24cv017@scholargrid.edu.in,Belagavi,Hosteller,Dean's Fellow
+2102,02SG23CV018,Sakshi Kamble,F,5,8,2023,8.86,02sg23cv018@scholargrid.edu.in,Pune,Day Scholar,Honor Grant
+2103,02SG24CV019,Chinmay Savadatti,M,5,6,2024,8.58,02sg24cv019@scholargrid.edu.in,Pune,Hosteller,Honor Grant
+2104,02SG25CV020,Payal Jadhav,F,5,4,2025,8.33,02sg25cv020@scholargrid.edu.in,Hubballi,Hosteller,Regular
+2105,02SG26CV021,Abhinav Kulkarni,M,5,2,2026,7.34,02sg26cv021@scholargrid.edu.in,Mangaluru,Day Scholar,Regular
+2106,02SG23RB001,Vihaan Hiremath,M,6,7,2023,7.48,02sg23rb001@scholargrid.edu.in,Bengaluru,Hosteller,Regular
+2107,02SG26RB002,Deepika Joshi,F,6,2,2026,8.26,02sg26rb002@scholargrid.edu.in,Pune,Hosteller,Regular
+2108,02SG26RB003,Atharv Gowda,M,6,2,2026,7.95,02sg26rb003@scholargrid.edu.in,Kalaburagi,Hosteller,Regular
+2109,02SG26RB004,Shraddha Pawar,F,6,2,2026,9.06,02sg26rb004@scholargrid.edu.in,Coimbatore,Hosteller,Honor Grant
+2110,02SG23RB005,Vinay Deshmukh,M,6,7,2023,8.78,02sg23rb005@scholargrid.edu.in,Dharwad,Hosteller,Honor Grant
+2111,02SG26RB006,Prisha Shenoy,F,6,2,2026,7.78,02sg26rb006@scholargrid.edu.in,Pune,Day Scholar,Regular
+2112,02SG23RB007,Lakshya Biradar,M,6,7,2023,7.33,02sg23rb007@scholargrid.edu.in,Mangaluru,Hosteller,Regular
+2113,02SG25RB008,Anushka Desai,F,6,3,2025,9.16,02sg25rb008@scholargrid.edu.in,Belagavi,Hosteller,Honor Grant
+2114,02SG24RB009,Lakshya Katti,M,6,6,2024,7.31,02sg24rb009@scholargrid.edu.in,Vijayapura,Hosteller,Regular
+2115,02SG23RB010,Gauri Desai,F,6,8,2023,9.94,02sg23rb010@scholargrid.edu.in,Chennai,Day Scholar,Dean's Fellow
+2116,02SG26RB011,Praveen Kulkarni,M,6,2,2026,8.25,02sg26rb011@scholargrid.edu.in,Udupi,Day Scholar,Regular
+2117,02SG25RB012,Trisha Bellad,F,6,3,2025,9.94,02sg25rb012@scholargrid.edu.in,Mysuru,Day Scholar,Dean's Fellow
+2118,02SG24RB013,Uday Gowda,M,6,6,2024,8.57,02sg24rb013@scholargrid.edu.in,Udupi,Day Scholar,Honor Grant
+2119,02SG26RB014,Yamini Kapoor,F,6,2,2026,8.21,02sg26rb014@scholargrid.edu.in,Hubballi,Day Scholar,Regular
+2120,02SG24RB015,Kabir Iyer,M,6,5,2024,8.06,02sg24rb015@scholargrid.edu.in,Shivamogga,Day Scholar,Regular
+2121,02SG25RB016,Aaradhya Patil,F,6,3,2025,8.84,02sg25rb016@scholargrid.edu.in,Bengaluru,Hosteller,Honor Grant
+2122,02SG25RB017,Lohith Rao,M,6,3,2025,9.94,02sg25rb017@scholargrid.edu.in,Pune,Hosteller,Dean's Fellow
+2123,02SG24RB018,Anushka Hegde,F,6,5,2024,7.54,02sg24rb018@scholargrid.edu.in,Hubballi,Day Scholar,Regular
+2124,02SG24RB019,Sanket Bansal,M,6,5,2024,8.36,02sg24rb019@scholargrid.edu.in,Udupi,Hosteller,Regular
+2125,02SG23RB020,Rhea Pawar,F,6,8,2023,8.12,02sg23rb020@scholargrid.edu.in,Hubballi,Day Scholar,Regular
+2126,02SG23RB021,Sanket Vyas,M,6,8,2023,9.94,02sg23rb021@scholargrid.edu.in,Davangere,Hosteller,Dean's Fellow
+2127,02SG24BT001,Reyansh Menon,M,7,5,2024,8.9,02sg24bt001@scholargrid.edu.in,Mangaluru,Day Scholar,Honor Grant
+2128,02SG23BT002,Monika Sharma,F,7,8,2023,6.63,02sg23bt002@scholargrid.edu.in,Coimbatore,Hosteller,Regular
+2129,02SG26BT003,Lohith Gowda,M,7,2,2026,8.15,02sg26bt003@scholargrid.edu.in,Ballari,Day Scholar,Regular
+2130,02SG25BT004,Myra Bellad,F,7,3,2025,8.12,02sg25bt004@scholargrid.edu.in,Hubballi,Day Scholar,Regular
+2131,02SG23BT005,Tarun Bellad,M,7,7,2023,7.82,02sg23bt005@scholargrid.edu.in,Davangere,Hosteller,Regular
+2132,02SG24BT006,Tejaswini Verma,F,7,5,2024,7.91,02sg24bt006@scholargrid.edu.in,Mysuru,Hosteller,Regular
+2133,02SG23BT007,Piyush Malhotra,M,7,7,2023,8.68,02sg23bt007@scholargrid.edu.in,Dharwad,Day Scholar,Honor Grant
+2134,02SG25BT008,Lavanya Kamat,F,7,4,2025,7.21,02sg25bt008@scholargrid.edu.in,Ballari,Day Scholar,Regular
+2135,02SG23BT009,Jatin Savadatti,M,7,8,2023,8.88,02sg23bt009@scholargrid.edu.in,Coimbatore,Hosteller,Honor Grant
+2136,02SG26BT010,Anvi Menon,F,7,2,2026,7.34,02sg26bt010@scholargrid.edu.in,Kalaburagi,Day Scholar,Regular
+2137,02SG25BT011,Dhruv Angadi,M,7,3,2025,6.82,02sg25bt011@scholargrid.edu.in,Hyderabad,Hosteller,Regular
+2138,02SG23BT012,Avni Kapoor,F,7,8,2023,9.44,02sg23bt012@scholargrid.edu.in,Mysuru,Hosteller,Dean's Fellow
+2139,02SG24BT013,Sanket Verma,M,7,6,2024,8.24,02sg24bt013@scholargrid.edu.in,Mangaluru,Hosteller,Regular
+2140,02SG23BT014,Anushka Mittal,F,7,8,2023,8.69,02sg23bt014@scholargrid.edu.in,Hubballi,Day Scholar,Honor Grant
+2141,02SG23BT015,Amogh Shinde,M,7,7,2023,9.56,02sg23bt015@scholargrid.edu.in,Vijayapura,Day Scholar,Dean's Fellow
+2142,02SG23BT016,Deepika Vyas,F,7,8,2023,6.3,02sg23bt016@scholargrid.edu.in,Mangaluru,Hosteller,Regular
+2143,02SG25BT017,Kabir Angadi,M,7,3,2025,8.12,02sg25bt017@scholargrid.edu.in,Coimbatore,Hosteller,Regular
+2144,02SG25BT018,Khushi Malhotra,F,7,3,2025,8.63,02sg25bt018@scholargrid.edu.in,Shivamogga,Hosteller,Honor Grant
+2145,02SG24BT019,Sanket Naik,M,7,6,2024,7.65,02sg24bt019@scholargrid.edu.in,Pune,Day Scholar,Regular
+2146,02SG23BT020,Anvi Verma,F,7,7,2023,7.4,02sg23bt020@scholargrid.edu.in,Dharwad,Day Scholar,Regular
+2147,02SG23BT021,Neeraj Gowda,M,7,8,2023,9.94,02sg23bt021@scholargrid.edu.in,Mysuru,Day Scholar,Dean's Fellow
+2148,02SG23AR001,Shubham Goudar,M,8,8,2023,8.46,02sg23ar001@scholargrid.edu.in,Hyderabad,Hosteller,Regular
+2149,02SG25AR002,Tejaswini Kulkarni,F,8,4,2025,9.39,02sg25ar002@scholargrid.edu.in,Belagavi,Day Scholar,Dean's Fellow
+2150,02SG25AR003,Mayank Rao,M,8,3,2025,9.38,02sg25ar003@scholargrid.edu.in,Pune,Day Scholar,Dean's Fellow
+2151,02SG26AR004,Jhanvi Naik,F,8,2,2026,9.0,02sg26ar004@scholargrid.edu.in,Vijayapura,Day Scholar,Honor Grant
+2152,02SG23AR005,Atharv Deshmukh,M,8,7,2023,8.02,02sg23ar005@scholargrid.edu.in,Belagavi,Day Scholar,Regular
+2153,02SG24AR006,Shraddha Chavan,F,8,6,2024,7.25,02sg24ar006@scholargrid.edu.in,Coimbatore,Hosteller,Regular
+2154,02SG23AR007,Uday Mathad,M,8,8,2023,6.96,02sg23ar007@scholargrid.edu.in,Shivamogga,Day Scholar,Regular
+2155,02SG23AR008,Nivedha Kamble,F,8,7,2023,8.64,02sg23ar008@scholargrid.edu.in,Kalaburagi,Day Scholar,Honor Grant
+2156,02SG26AR009,Reyansh Jadhav,M,8,2,2026,9.75,02sg26ar009@scholargrid.edu.in,Hyderabad,Hosteller,Dean's Fellow
+2157,02SG25AR010,Lavanya Rao,F,8,4,2025,6.98,02sg25ar010@scholargrid.edu.in,Mysuru,Day Scholar,Regular
+2158,02SG26AR011,Soham Hegde,M,8,2,2026,7.46,02sg26ar011@scholargrid.edu.in,Kalaburagi,Hosteller,Regular
+2159,02SG25AR012,Anvi Katti,F,8,3,2025,8.28,02sg25ar012@scholargrid.edu.in,Dharwad,Day Scholar,Regular
+2160,02SG23AR013,Shubham Vyas,M,8,7,2023,9.49,02sg23ar013@scholargrid.edu.in,Hubballi,Day Scholar,Dean's Fellow
+2161,02SG24AR014,Ira Bansal,F,8,6,2024,8.29,02sg24ar014@scholargrid.edu.in,Belagavi,Day Scholar,Regular
+2162,02SG26AR015,Rishabh Reddy,M,8,2,2026,8.81,02sg26ar015@scholargrid.edu.in,Davangere,Hosteller,Honor Grant
+2163,02SG26AR016,Varsha Deshmukh,F,8,2,2026,8.76,02sg26ar016@scholargrid.edu.in,Hyderabad,Day Scholar,Honor Grant
+2164,02SG24AR017,Vinay Bhat,M,8,6,2024,8.06,02sg24ar017@scholargrid.edu.in,Belagavi,Hosteller,Regular
+2165,02SG24AR018,Varsha Kamat,F,8,6,2024,9.61,02sg24ar018@scholargrid.edu.in,Belagavi,Day Scholar,Dean's Fellow
+2166,02SG25AR019,Chetan Mittal,M,8,3,2025,7.17,02sg25ar019@scholargrid.edu.in,Coimbatore,Hosteller,Regular
+2167,02SG23AR020,Sangeetha Shinde,F,8,8,2023,7.39,02sg23ar020@scholargrid.edu.in,Pune,Day Scholar,Regular
+2168,02SG24AR021,Shubham Kamat,M,8,6,2024,7.68,02sg24ar021@scholargrid.edu.in,Coimbatore,Hosteller,Regular
